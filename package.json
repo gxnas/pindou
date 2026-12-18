@@ -1,0 +1,15 @@
+{
+  "name": "pindou",
+  "version": "1.0.0",
+  "private": true,
+  "description": "拼豆图纸生成器 - Cloudflare Workers 版",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

@@ -1,0 +1,12 @@
+# Cloudflare Workers 部署配置
+# 文档：https://developers.cloudflare.com/workers/wrangler/configuration/
+
+name = "pindou"
+main = "src/index.js"
+compatibility_date = "2026-12-18"
+
+# 静态资源目录：原单文件应用放在 public/index.html
+# Workers 通过 ASSETS 绑定读取，入口脚本负责补充响应头与回退逻辑
+[assets]
+directory = "./public"
+binding = "ASSETS"
